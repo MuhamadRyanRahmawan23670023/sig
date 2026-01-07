@@ -1,0 +1,122 @@
+[
+    {
+        "name": "Karangtengah",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.89,
+        "lng": 110.64
+    },
+    {
+        "name": "Guntur",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.90,
+        "lng": 110.65
+    },
+    {
+        "name": "Sayung",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.88,
+        "lng": 110.63
+    },
+    {
+        "name": "Bonang",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.87,
+        "lng": 110.66
+    },
+    {
+        "name": "Karangawen",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.91,
+        "lng": 110.62
+    },
+    {
+        "name": "Gajah",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.86,
+        "lng": 110.67
+    },
+    {
+        "name": "Dempet",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.92,
+        "lng": 110.61
+    },
+    {
+        "name": "Karanganyar 1",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.85,
+        "lng": 110.68
+    },
+    {
+        "name": "Mranggen (kloter 42)",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.93,
+        "lng": 110.60
+    },
+    {
+        "name": "Wonosalam",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.84,
+        "lng": 110.69
+    },
+    {
+        "name": "Wedung",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.94,
+        "lng": 110.59
+    },
+    {
+        "name": "Kebonagung",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.83,
+        "lng": 110.70
+    },
+    {
+        "name": "Karanganyar 2",
+        "jumlah": 356,
+        "kuota": 356,
+        "kategori": "Tertinggi",
+        "lat": -6.95,
+        "lng": 110.58
+    },
+    {
+        "name": "Mranggen (cadangan)",
+        "jumlah": 90,
+        "kuota": 106,
+        "kategori": "Sedang",
+        "lat": -6.96,
+        "lng": 110.57
+    },
+    {
+        "name": "Demak",
+        "jumlah": 35,
+        "kuota": 45,
+        "kategori": "Terendah",
+        "lat": -6.97,
+        "lng": 110.56
+    }
+]

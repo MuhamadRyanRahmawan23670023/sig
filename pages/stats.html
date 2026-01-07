@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistik Jamaah Haji - SIG Demak</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container mt-4">
+        <div class="text-center mb-4">
+            <a href="../index.html" class="btn btn-secondary btn-lg">← Kembali ke Home</a>
+        </div>
+        <h2 class="text-center">Statistik Jamaah Haji Kabupaten Demak</h2>
+        <p class="text-center">Korelasi: Kuota haji sama dengan jumlah jamaah yang berangkat haji per kecamatan/kloter.</p>
+        <div class="row">
+            <div class="col-md-12">
+                <h4>Kuota Haji per Kecamatan</h4>
+                <canvas id="barChart"></canvas>
+            </div>
+        </div>
+        <div class="mt-4">
+            <h4>Data Tabel</h4>
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Kecamatan</th>
+                        <th>Kuota</th>
+                        <th>Kategori</th>
+                    </tr>
+                </thead>
+                <tbody id="dataTable">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const data = [
+            {
+                "name": "Karangtengah",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.89,
+                "lng": 110.64
+            },
+            {
+                "name": "Guntur",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.90,
+                "lng": 110.65
+            },
+            {
+                "name": "Sayung",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.88,
+                "lng": 110.63
+            },
+            {
+                "name": "Bonang",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.87,
+                "lng": 110.66
+            },
+            {
+                "name": "Karangawen",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.91,
+                "lng": 110.62
+            },
+            {
+                "name": "Gajah",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.86,
+                "lng": 110.67
+            },
+            {
+                "name": "Dempet",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.92,
+                "lng": 110.61
+            },
+            {
+                "name": "Karanganyar 1",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.85,
+                "lng": 110.68
+            },
+            {
+                "name": "Mranggen (kloter 42)",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.93,
+                "lng": 110.60
+            },
+            {
+                "name": "Wonosalam",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.84,
+                "lng": 110.69
+            },
+            {
+                "name": "Wedung",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.94,
+                "lng": 110.59
+            },
+            {
+                "name": "Kebonagung",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.83,
+                "lng": 110.70
+            },
+            {
+                "name": "Karanganyar 2",
+                "jumlah": 356,
+                "kuota": 356,
+                "kategori": "Tertinggi",
+                "lat": -6.95,
+                "lng": 110.58
+            },
+            {
+                "name": "Mranggen (cadangan)",
+                "jumlah": 106,
+                "kuota": 106,
+                "kategori": "Sedang",
+                "lat": -6.96,
+                "lng": 110.57
+            },
+            {
+                "name": "Demak",
+                "jumlah": 45,
+                "kuota": 45,
+                "kategori": "Terendah",
+                "lat": -6.97,
+                "lng": 110.56
+            }
+        ];
+        // Bar Chart
+        const labels = data.map(item => item.name);
+        const values = data.map(item => item.kuota);
+        const ctxBar = document.getElementById('barChart').getContext('2d');
+        new Chart(ctxBar, {
+            type: 'bar',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: 'Kuota Haji',
+                    data: values,
+                    backgroundColor: 'rgba(54, 162, 235, 0.5)',
+                    borderColor: 'rgba(54, 162, 235, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // Table
+        const tableBody = document.getElementById('dataTable');
+        data.forEach(item => {
+            const row = `<tr>
+                <td>${item.name}</td>
+                <td>${item.kuota}</td>
+                <td>${item.kategori}</td>
+            </tr>`;
+            tableBody.innerHTML += row;
+        });
+    </script>
+</body>
+</html>
